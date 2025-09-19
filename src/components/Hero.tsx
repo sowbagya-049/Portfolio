@@ -68,7 +68,7 @@ const Hero: React.FC = () => {
           {/* Social Links */}
           <div className="flex gap-4">
             <a
-              href="https://github.com/sowbagya-c49"
+              href="https://github.com/sowbagya-049/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-white rounded-full shadow-md hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300"

@@ -15,7 +15,9 @@ const Projects: React.FC = () => {
         "Improved data organization and accessibility"
       ],
       icon: <Database className="text-blue-600" size={32} />,
-      gradient: "from-blue-500 to-cyan-500"
+      gradient: "from-blue-500 to-cyan-500",
+      github: "https://github.com/sowbagya-049/libraya_management_system",
+      live: "https://your-live-demo-link.com"
     },
     {
       title: "Freelancer Management System",
@@ -30,7 +32,9 @@ const Projects: React.FC = () => {
         "Enhanced skills in Java development and web technologies"
       ],
       icon: <Globe className="text-purple-600" size={32} />,
-      gradient: "from-purple-500 to-pink-500"
+      gradient: "from-purple-500 to-pink-500",
+      github: "https://github.com/sowbagya-049/Freelancer-Management-System-Using-java",
+      live: ""
     },
     {
       title: "Spam Call Detection and Blocker System",
@@ -45,7 +49,9 @@ const Projects: React.FC = () => {
         "Interactive GUI with visual representation"
       ],
       icon: <Shield className="text-green-600" size={32} />,
-      gradient: "from-green-500 to-teal-500"
+      gradient: "from-green-500 to-teal-500",
+      github: "https://github.com/Sumetha30/Spam-call-Detection-And-Blocker",
+      live: ""
     }
   ];
 
@@ -68,12 +74,28 @@ const Projects: React.FC = () => {
                 <div className="flex items-center justify-between mb-4">
                   {project.icon}
                   <div className="flex gap-2">
-                    <button className="p-2 bg-white/20 rounded-full hover:bg-white/30 transition-colors">
-                      <ExternalLink size={16} />
-                    </button>
-                    <button className="p-2 bg-white/20 rounded-full hover:bg-white/30 transition-colors">
-                      <Github size={16} />
-                    </button>
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="Live Demo"
+                        className="p-2 bg-white/20 rounded-full hover:bg-white/30 transition-colors"
+                      >
+                        <ExternalLink size={16} />
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="View Code"
+                        className="p-2 bg-white/20 rounded-full hover:bg-white/30 transition-colors"
+                      >
+                        <Github size={16} />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <h3 className="text-xl font-bold mb-2">{project.title}</h3>
